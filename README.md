@@ -1,98 +1,40 @@
-# Linux RECON Script
 
-A Bash scripting project developed as part of the
+# Applied Script - AS20
+
+Course exercises developed as part of the
 **Applied Script course at Frans Schartaus Handelsinstitut**.
 
 ## Overview
 
-This project automates system information gathering
-in Linux environments. The goal is to develop a
-better understanding of reconnaissance, Linux
-commands and cybersecurity automation.
+This repository contains practical exercises focused on
+scripting, Linux, cybersecurity and version control.
 
-## Features
+## Course Exercises
 
-- User account information
-- Operating system and kernel information
-- System uptime
-- CPU and memory information
-- Disk space usage
-- Network connectivity
-
-## Requirements
-
-- Linux
-- Bash
-- Standard Linux command-line tools
-
-## Usage
-
-Make the script executable:
-
-```bash
-chmod +x Pytest.sh
-```
-
-Run the script:
-
-```bash
-./Pytest.sh
-```
-
-Save the output to a text file:
-
-```bash
-./Pytest.sh > data.txt
-```
-
-## Project Structure
-
-- `Pytest.sh` - Main Bash script
-- `README.md` - Project documentation
+| Exercise | Description |
+|---|---|
+| [Exercise 1](01-mini-linux/) | Linux Reconnaissance and GitHub |
+| [Exercise 2](02-MDHashcat/) | MD5 Hash Cracking with Hashcat |
+| [Exercise 3](03-AV-EDR-Testing/) | Antivirus and EDR Testing |
 
 ## Learning Objectives
 
 - Linux command-line tools
 - Bash scripting
-- Information gathering
-- Output filtering
-- File permissions
-- Cybersecurity automation
 - Git and version control
-
-## Test Environment
-
-- Kali Linux
-- VirtualBox
+- Cybersecurity automation
+- Password security
+- Endpoint security
+- Security testing
 
 ## Disclaimer
 
-This project is intended for educational purposes
+All exercises are intended for educational purposes
 and authorized lab environments only.
-
-## Script Output
-
-The following screenshots demonstrate a successful
-execution of the RECON script in a Kali Linux VM.
-
-### System Information
-
-![User and System Information](screenshots/System.png)
-
-### User Information
-![User Information](screenshots/User.png)
-
-### Hardware Information
-
-![Hardware Information](screenshots/Hardware.png)
-
-### Network Information
-
-![Network Information](screenshots/Network.png)
 
 ## Author
 
 Kim Källström
 
-Cyber Security Specialist Student
+IT & Cyber Security Specialist Student  
 Frans Schartaus Handelsinstitut
