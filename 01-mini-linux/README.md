@@ -75,6 +75,13 @@ and authorized lab environments only.
 The following screenshots demonstrate a successful
 execution of the RECON script in a Kali Linux VM.
 
+## Full Script Execution
+
+The screenshot below demonstrates a complete execution
+of the Bash script in a Kali Linux virtual machine.
+
+![Full Script Execution](dump.png)
+
 ### System Information
 
 ![User and System Information](screenshots/System.png)
