@@ -84,7 +84,7 @@ def main():
     print("=" * 50)
 
 # Fasta konstanter för programmet (Går att ändra på efter behov)
-PWD_LGT = 3
+PWD_LGT = 9
 NO_PASS = 3
 
 # Standard Python idiom för att kontrollera om skriptet körs direkt!
