@@ -24,3 +24,6 @@ secrets/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Exercise 2 - Required educational test hashes
+!/02-MDHashcat/my_passwords.txt
