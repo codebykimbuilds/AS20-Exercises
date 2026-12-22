@@ -4,6 +4,7 @@
 
 import platform
 import sys
+import hashlib
 
 print("=" * 40)
 print("         AV/EDR DETECTION TEST")
@@ -26,3 +27,13 @@ elif system == "Darwin":
 else:
     print(f"Error: Unsupported operating system: {system}")
     sys.exit(1)
+
+# Standard EICAR antivirus test signature
+eicar_str = r"X5O!P%@AP[4\PZX54(P^)7CC)7}$EICAR-STANDARD-ANTIVIRUS-TEST-FILE!$H+H*"
+
+# Calculate SHA-256 hash
+sha256_hash = hashlib.sha256(eicar_str.encode("utf-8")).hexdigest()
+
+# Display hash and VirusTotal lookup URL
+print(f"[*] EICAR SHA-256: {sha256_hash}")
+print(f"[*] VirusTotal: https://www.virustotal.com/gui/file/{sha256_hash}")
