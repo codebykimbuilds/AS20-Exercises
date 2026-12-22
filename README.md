@@ -1,4 +1,4 @@
-
+﻿
 # Applied Script - AS20
 
 Course exercises developed as part of the
@@ -15,7 +15,7 @@ scripting, Linux, cybersecurity and version control.
 |---|---|
 | [Exercise 1](01-mini-linux/) | Linux Reconnaissance and GitHub |
 | [Exercise 2](02-MDHashcat/) | MD5 Hash Cracking with Hashcat |
-| [Exercise 3](03-AV-EDR-Testing/) | Antivirus and EDR Testing |
+| [Exercise 3](3-mini-edr/) | Antivirus and EDR Testing |
 
 ## Learning Objectives
 
@@ -34,7 +34,8 @@ and authorized lab environments only.
 
 ## Author
 
-Kim Källström
+Kim KÃ¤llstrÃ¶m
 
 IT & Cyber Security Specialist Student  
 Frans Schartaus Handelsinstitut
+
