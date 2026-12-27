@@ -121,3 +121,24 @@ Kim Källström
 IT and Cybersecurity Specialist Student
 
 Frans Schartaus Handelsinstitut
+
+
+## Crack Challenge - Completed by Elliot Bagge
+
+I successfully cracked all 10 MD5 hashes using Hashcat.
+
+- Challenger: Elliot Bagge
+- Date: 2026-12-27
+- Hash algorithm: MD5
+- Attack method: Mask attack
+- Password length: 10 numeric digits
+- Result: 10/10 hashes recovered (100%)
+- Execution time: Approximately 26 seconds
+
+### Proof of successful cracking
+
+![Hashcat proof - 10 of 10 hashes cracked](pwned.png)
+
+### Victory Signature
+
+**PWNED by Elliot Bagge - 10/10 MD5 hashes cracked!**
