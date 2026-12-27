@@ -80,10 +80,6 @@ virtual machine using Hashcat v7.1.2.
 
 ![Hashcat Test](screenshots/hashcat-test.png)
 
-## Crack Challenge
-
-Pending collaboration with a classmate.
-
 ## Security Reflection
 
 The exercise demonstrates that even randomly generated
